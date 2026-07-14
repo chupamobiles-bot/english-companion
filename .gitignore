@@ -1,0 +1,25 @@
+*.iml
+.gradle/
+.kotlin/
+build/
+/local.properties
+.idea/
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Secrets / signing — never commit
+*.jks
+*.keystore
+
+# Build artifacts
+/app/release/
+
+# Local tooling (not relevant to other contributors)
+/.claude/
+/graphify-out/
+
+# Unrelated project sharing this folder
+/chupamobiles-top-apps/
